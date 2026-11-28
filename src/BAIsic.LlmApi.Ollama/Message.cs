@@ -15,6 +15,9 @@ namespace BAIsic.LlmApi.Ollama
         [JsonPropertyName("content")]
         public string Content { get; set; } = string.Empty;
 
+        [JsonPropertyName("thinking")]
+        public string Thinking { get; set; } = string.Empty;
+
         [JsonPropertyName("images")]
         public string[]? Images { get; set; }
 

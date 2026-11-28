@@ -88,7 +88,7 @@ namespace BAIsic.LlmApi.Ollama
         [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
         public int? NumPredict { get; set; }
 
-        /// <summary>
+          /// <summary>
         /// Sets the number of threads to use during computation. By default, Ollama will detect this for optimal performance.
         /// It is recommended to set this value to the number of physical CPU cores your system has (as opposed to the logical number of cores).
         /// </summary>
